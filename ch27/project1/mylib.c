@@ -8,7 +8,7 @@ int data_input()
 	scanf("%d", &a);
 	return a;
 }
-int compare(int a, int b)
+int bigger(int a, int b)
 {
 	if (a >= b) {
 		return a;
